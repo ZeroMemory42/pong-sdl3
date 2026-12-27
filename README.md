@@ -8,6 +8,8 @@
 ![SDL3](https://img.shields.io/badge/SDL-3.4.22-1D4E89)
 ![Windows](https://img.shields.io/badge/Windows-x64-0078D4)
 
+### [⬇️ Télécharger pour Windows](https://github.com/ZeroMemory42/pong-sdl3/releases/latest)
+
 <img src="docs/pong.gif" alt="Un échange entre le joueur et le bot" width="640">
 
 </div>
